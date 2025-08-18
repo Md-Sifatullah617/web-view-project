@@ -9,7 +9,7 @@ void main() {
       const SystemUiOverlayStyle(statusBarColor: Colors.transparent));
   runApp(
     DevicePreview(
-      enabled: kIsWeb && !kReleaseMode,
+      enabled: kIsWeb,
       builder: (context) => const MyApp(),
     ),
   );

@@ -22,7 +22,7 @@ permissions:
 
 env:
   CHANNEL: "stable" # use latest stable Flutter
-  DEPLOY_KEYWORD: "[deploy-web]" # commit message must contain this to auto deploy
+  DEPLOY_KEYWORD: "deploy-web" # commit message must contain this to auto deploy
 
 jobs:
   build-and-deploy:
