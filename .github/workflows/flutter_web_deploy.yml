@@ -2,18 +2,18 @@ name: Deploy Flutter Web to GitHub Pages
 
 on:
   push:
-    branches: ['**'] # any branch
+    branches: ["**"] # any branch
     paths:
-      - 'lib/**'
-      - 'web/**'
-      - 'pubspec.yaml'
-      - '.github/workflows/flutter_web_deploy.yml'
+      - "lib/**"
+      - "web/**"
+      - "pubspec.yaml"
+      - ".github/workflows/flutter_web_deploy.yml"
   workflow_dispatch:
     inputs:
       force:
-        description: 'Force deploy (ignore keyword)'
+        description: "Force deploy (ignore keyword)"
         required: false
-        default: 'false'
+        default: "false"
 
 permissions:
   contents: write # needed for gh-pages push
@@ -32,7 +32,6 @@ jobs:
        contains(github.event.head_commit.message, '[deploy-web]')) ||
       (github.event_name == 'workflow_dispatch' && github.event.inputs.force == 'true')
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout source
         uses: actions/checkout@v4

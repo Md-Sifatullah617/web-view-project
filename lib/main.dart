@@ -1,8 +1,8 @@
-import 'package:app/home_page.dart';
 import 'package:device_preview_plus/device_preview_plus.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:thesoumiscanproductbd/home_page.dart';
 
 void main() {
   SystemChrome.setSystemUIOverlayStyle(
